@@ -5,6 +5,11 @@
 !吴宗繁 基于FPGA的高能效脉冲神经网络硬件加速器设计.pdf
 stop_sim
 break_sim
+srcs/sim/offline/output
+srcs/sim/offline/调参说明.md
+
+### dsh
+.dsh
 
 ### ====================== vivado prj=============================
 

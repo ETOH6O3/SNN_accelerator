@@ -219,7 +219,7 @@ W_MIN       = -128    # 权重下限（8bit 有符号 Q7）
 W_MAX       = 127     # 权重上限
 
 # ---- 训练规模 ----
-N_TRAIN_SAMPLES = 8192    # 【本次】训练多少个样本（不是「训练到第几个」）。
+N_TRAIN_SAMPLES = 10    # 【本次】训练多少个样本（不是「训练到第几个」）。
                          # 断点恢复时，本值表示「在此基础上再训练多少个」。
 
 # ---- 断点恢复 ----
@@ -236,7 +236,7 @@ EVAL_ASSIGN_LIMIT = max(1, int(round(EVAL_TEST_LIMIT * ASSIGN_FRACTION)))  # 派
 EVAL_PRESENTATIONS = 1   # 测试集呈现次数（>1 时重新泊松编码取平均，需 snntorch）
 
 # ---- 中途导出（每 N 个样本：导出权重 + 图片 + 一次轻量评估）----
-EXPORT_EVERY_SAMPLES = 256  # 每 N 个样本中途导出+评估（0 = 仅结束时）
+EXPORT_EVERY_SAMPLES = 1  # 每 N 个样本中途导出+评估（0 = 仅结束时）
 
 # ---- 数据与输出路径 ----
 HERE        = Path(__file__).resolve().parent

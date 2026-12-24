@@ -46,7 +46,7 @@ module Neuron_Update_I
       neuron_data_o.v_mem = consts_pkg::VRest;
       // neuron_data_o.t_ref = 4'd0;
       // 如果重置不应期，那么任何神经元发放后下一时间步不应期又被清零，不应期的设置将变得无意义
-      neuron_data_o.t_ref = neuron_data_i.t_ref;
+      neuron_data_o.t_ref = neuron_data_i.t_ref - 1;
       // neuron_data_o.calcium = 4'd0; // 不重置钙变量
     end else begin
       if (neuron_data_i.t_ref != 4'd0) begin

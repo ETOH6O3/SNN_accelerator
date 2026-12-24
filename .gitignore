@@ -7,6 +7,7 @@ stop_sim
 break_sim
 srcs/sim/offline/output
 srcs/sim/offline/调参说明.md
+srcs/sim/offline/v3v4历史对照/data
 
 ### dsh
 .dsh
@@ -494,4 +495,5 @@ MigrationBackup/
 FodyWeavers.xsd
 
 !srcs/cpp_lib/hdf5_poisson_code_reader_for_dpic/x64
+
 
